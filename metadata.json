@@ -1,0 +1,5 @@
+{
+  "name": "Gerenciador Financeiro Pessoal",
+  "description": "Um aplicativo web para gerenciar contas a pagar, contas a receber, contas a vencer e histórico de transações, ajudando a manter suas finanças organizadas.",
+  "requestFramePermissions": []
+}
